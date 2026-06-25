@@ -1,0 +1,9 @@
+{
+  "/dashboard/overview/page": "app/dashboard/overview/page.js",
+  "/dashboard/settings/shipping/page": "app/dashboard/settings/shipping/page.js",
+  "/dashboard/settings/general/page": "app/dashboard/settings/general/page.js",
+  "/dashboard/settings/payments/page": "app/dashboard/settings/payments/page.js",
+  "/dashboard/settings/locations/page": "app/dashboard/settings/locations/page.js",
+  "/dashboard/settings/policies/page": "app/dashboard/settings/policies/page.js",
+  "/dashboard/settings/checkout/page": "app/dashboard/settings/checkout/page.js"
+}
